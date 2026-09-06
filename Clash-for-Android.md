@@ -41,11 +41,11 @@ Clash for Android (简称 CFA) 是一款基于 Clash 核心的安卓客户端，
 
 软件安装完成后，启动即可进入软件主界面，点击配置进入配置界面，如下图所示。
 
-![alt](url)
+![Clash for Android 配置界面](https://github.com/user-attachments/assets/6f76d14e-7536-4a3d-bcf4-59b85ba310f1)
 
 点击软件右上角的 ➕ 键，添加配置文件，图下图所示，有两种添加配置文件的方式。
 
-![alt](url)
+![Clash for Android 创建配置](https://github.com/user-attachments/assets/f9be2631-2746-4a6b-a99c-74e4fcbf5937)
 
 ### 添加配置文件
 
@@ -60,31 +60,31 @@ Clash for Android (简称 CFA) 是一款基于 Clash 核心的安卓客户端，
 
 远程订阅地址即从 URL 导入，从订阅连接获取配置，这也是目前最流行的方式，如下图所示。
 
-![alt](url)
+![Clash for Android 从 URL 导入配置文件](https://github.com/user-attachments/assets/641ea94e-ebc0-4fc6-b5b6-03fdaec069c1)
 
 #### 本地配置文件
 
 本地配置文件即从文件导入，从配置文件所在文件夹导入，如下图所示。
 
-![alt](url)
+![Clash for Android 从文件导入配置文件](https://github.com/user-attachments/assets/683a2b02-dfe0-4557-9cd2-4247fec1d032)
 
 ### 启用代理
 
 在创建完Clash配置文件之后，就可以启动系统代理了，点击软件主界面最上方的已停止按钮启动系统代理，如下图所示。
 
-![alt](url)
+![Clash for Android 启用代理](https://github.com/user-attachments/assets/935284c9-1a5e-4514-b8b7-a6b87f78ba06)
 
 ### 切换代理节点
 
 点击软件主界面的代理，进入Clash节点列表页面，选择合适的节点并选中连接，如下图所示。
 
-![alt](url)
+![Clash for Android 切换节点](https://github.com/user-attachments/assets/6760fc0c-2e97-4215-93a9-9842414a0d58)
 
 ### 切换代理模式
 
 在上图中的代理页面，点击左上角的图标，在弹出的窗口中点击模式，即可切换代理模式，如下图所示。
 
-![alt](url)
+![Clash for Android 切换代理模式](https://github.com/user-attachments/assets/09342e22-68de-4094-939b-d7e57bbd785c)
 
 Clash for Android 代理模式一共有四种，分别是直连模式、全局模式、规则模式、脚本模式。
 

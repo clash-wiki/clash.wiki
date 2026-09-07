@@ -41,11 +41,11 @@ Clash Meta for Android (CMFA) 是一款基于 Mihomo (原 Clash Meta) 内核开�
 
 软件安装完成后，启动即可进入软件主界面，点击配置进入配置界面，如下图所示。
 
-![alt](url)
+![Clash Meta For Android 配置界面](https://github.com/user-attachments/assets/c91ed256-171a-4d2c-8ba8-61d6d45ee934)
 
 点击软件右上角的 ➕ 键，添加配置文件，图下图所示，有两种添加配置文件的方式。
 
-![alt](url)
+![Clash Meta For Android 创建配置](https://github.com/user-attachments/assets/9e7c2b1f-c25b-472d-9f4d-dc3df7013508)
 
 ### 添加配置文件
 
@@ -60,35 +60,35 @@ Clash Meta for Android (CMFA) 是一款基于 Mihomo (原 Clash Meta) 内核开�
 
 远程订阅地址即从 URL 导入，从订阅连接获取配置，这也是目前最流行的方式，如下图所示。
 
-![alt](url)
+![Clash Meta For Android 从 URL 导入配置文件](https://github.com/user-attachments/assets/b106d78f-3e77-4611-b762-c1a58b91ed8b)
 
 #### 本地配置文件
 
 本地配置文件即从文件导入，从配置文件所在文件夹导入，如下图所示。
 
-![alt](url)
+![Clash Meta For Android 从文件导入配置文件](https://github.com/user-attachments/assets/4293b9c7-3dab-438b-bdab-9d8f62ff89d5)
 
 ### 启用代理
 
 在创建完Clash配置文件之后，就可以启动系统代理了，点击软件主界面最上方的已停止按钮启动系统代理，如下图所示。
 
-![alt](url)
+![Clash Meta For Android 启用代理](https://github.com/user-attachments/assets/022539c6-7251-4b46-a44f-1374df50458f)
 
 成功启用系统代理后，如下图所示。
 
-![alt](url)
+![Clash Meta For Android 成功启用代理](https://github.com/user-attachments/assets/da624b70-dbf4-476a-a275-cdf85fab3e80)
 
 ### 切换代理节点
 
 点击软件主界面的代理，进入Clash节点列表页面，选择合适的节点并选中连接，如下图所示。
 
-![alt](url)
+![Clash Meta For Android 切换节点](https://github.com/user-attachments/assets/f426a8db-6461-4157-8af1-fd454826c725)
 
 ### 切换代理模式
 
 在上图中的代理页面，点击左上角的图标，在弹出的窗口中点击模式，即可切换代理模式，如下图所示。
 
-![alt](url)
+![Clash Meta For Android 切换代理模式](https://github.com/user-attachments/assets/e2f3869a-a3d8-4a61-9cf8-67574b502701)
 
 Clash代理模式一共有三种，分别是直连模式、全局模式、规则模式、脚本模式。
 

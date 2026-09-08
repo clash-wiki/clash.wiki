@@ -41,23 +41,23 @@ ClashX 是一款专为 macOS 开发的图形化代理软件，基于功能强大
 
 启动软件，点击状态栏中的小猫咪软件图标，打开【主菜单】 -> 【配置】 -> 【托管配置】 -> 【管理】，如下图所示。
 
-![alt](url)
+![ClashX 配置文件管理](https://github.com/user-attachments/assets/2a6249f4-1825-4118-acd0-da3c7782df03)
 
 随后在弹出的托管的配置文件窗口中，点击添加按钮，如下图所示。
 
-![alt](url)
+![ClashX 托管的配置文件](https://github.com/user-attachments/assets/dc1daf10-abd9-4a00-b16e-e8f8457403ba)
 
 在弹出的添加托管配置文件窗口中，在 Url 处输入Clash节点订阅地址，在 Config Name 处输入配置文件名称，点击确定按钮即可完成机场订阅 的添加，如下图所示。
 
-![alt](url)
+![ClashX 添加托管配置文件](https://github.com/user-attachments/assets/137bc195-2965-4497-8ca0-f1235122ff66)
 
 点击状态栏中的小猫咪软件图标，打开【主菜单】 ->【配置】，选择刚刚添加的配置文件，如下图所示。
 
-![alt](url)
+![ClashX 选择配置文件](https://github.com/user-attachments/assets/60a79850-8cc2-4af5-b921-d2021094e1ce)
 
 点击状态栏中的小猫咪软件图标，打开【主菜单】 ->【设置为系统代理】，即可启动软件代理，启动后【启动为系统代理】前会出现【√】如下图所示。
 
-![alt](url)
+![ClashX 设置系统代理](https://github.com/user-attachments/assets/964ac122-ffcf-44ca-801d-a01ca0fab0c3)
 
 此时状态栏小喵咪图标的颜色会变色，同时使用代理上网会显示实时速率，至此Clash节点订阅地址设置完成，即可开始科学上网了。
 

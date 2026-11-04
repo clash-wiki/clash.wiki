@@ -1,11 +1,11 @@
-# Clash Wiki 别通读：先定客户端再点页
+# Clash Wiki：客户端怎么选再往下点
 
 这是说明书堆，不是产品目录。首页只帮你「定位」——选对客户端页，按截图做，通了再回来看别的。
 
 ## 建议路径（大概 15 分钟）
 
 1. **定设备**：电脑还是手机？只要菜单栏还是要完整窗口？
-2. **定壳子**（还在维护的）：
+2. **定客户端**（还在维护的）：
    - 桌面完整窗口 → [[Clash-Verge-Rev|Clash Verge Rev]]
    - 桌面新 UI / 还要安卓同皮 → [[FlClash|FlClash]]
    - 安卓 → [[Clash-Meta-For-Android|Clash Meta for Android]]
@@ -18,7 +18,7 @@
 
 每页结构不完全一样（有意为之），但通常都有：下载位置、首次导入订阅、代理模式差异、一两个容易踩的坑。[[Clash-Verge-Rev|Clash Verge Rev]] 写得相对最细，其它页用来对照「按钮叫什么」。
 
-若你从旧壳搬家：
+若你从旧客户端搬家：
 
 | 你原来用 | 建议迁到 | 备份说明页 |
 |---|---|---|
@@ -27,7 +27,7 @@
 | Clash for Android | Clash Meta for Android | [[Clash-for-Android|Clash for Android]] |
 | ClashX | ClashX Meta 或 Clash Verge Rev | [[ClashX|ClashX]] |
 
-## 还有这些壳的单独说明
+## 还有这些客户端的单独说明
 
 [[Bettbox|Bettbox]] · [[Clash-Nyanpasu|Clash Nyanpasu]] · [[Sparkle|Sparkle]] · [[Surfboard|Surfboard]] · [[v2rayN|v2rayN]] · [[v2rayNG|v2rayNG]] · [[V2rayU|V2rayU]]
 
